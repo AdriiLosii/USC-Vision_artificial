@@ -1,0 +1,13 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Editor / SO
+.vscode/
+.DS_Store
+
+# Ficheros generados demasiado grandes para GitHub (ver README)
+TFM/Code/GestureRecognitionProjects/Our_project/src/dataset.csv
+Practicas/P5/P5-Adrian_Losada_Alvarez/features/LBP_features.csv
+Practicas/P7/caltech101/
